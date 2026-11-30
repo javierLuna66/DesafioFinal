@@ -55,7 +55,7 @@ Prueba de recuperación: Al guardar una simulación, es posible cerrar sesión, 
 
 ## 🔗 Enlaces de Interés
 - Aplicación Desplegada: https://desafio-final-taupe.vercel.app/
-- Repositorio GitHub: https://github.com/javierLuna66/DesafioIntFinal.git
+- Repositorio GitHub: https://github.com/javierLuna66/DesafioFinal.git
 
 ## 👥 Autores
 - Luna Rojas Javier
