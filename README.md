@@ -54,7 +54,7 @@ El sistema cuenta con un modelo relacional (6 tablas: caso_estudio, escenario, s
 Prueba de recuperación: Al guardar una simulación, es posible cerrar sesión, reiniciar el navegador y recuperar los parámetros exactos, los resultados y el historial desde la pestaña "Historial" de la plataforma.
 
 ## 🔗 Enlaces de Interés
-- Aplicación Desplegada: https://metodosnumericosproyecto.netlify.app/
+- Aplicación Desplegada: https://desafio-final-taupe.vercel.app/
 - Repositorio GitHub: https://github.com/javierLuna66/DesafioIntFinal.git
 
 ## 👥 Autores
